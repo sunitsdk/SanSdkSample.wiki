@@ -1,4 +1,4 @@
-# Mopub Mediation——Custom San SDK
+# Mopub Mediation Custom San SDK
 
 ## Step 1.Add the San SDK and Custom SDK
 
@@ -7,15 +7,13 @@ open your project and update the app module’s build.gradle to have the followi
 ```
 repositories {
     // ... other project repositories
-    maven {url "https://dl.bintray.com/sunitsdk/SUnit"}// // San open sdk
-    maven {url "https://dl.bintray.com/sunitsdk/mediation"}// San mediation sdk
+    maven {url "https://dl.bintray.com/sunitsdk/SUnit"}
 }
 //...
 
 dependencies {
     // ... other project dependencies
-    api "com.sunit:san-sdk:3.0.1.+"// San open sdk
-    implementation "com.sunit.mediation:mpub-san:3.0.1.2"// Mopub mediation Custom San SDK
+    api "com.sunit:mopub-san:3.0.1.8"// San open sdk
 }
 ```
 
@@ -44,5 +42,5 @@ MoPubNative.registerAdRenderer(sanAdRenderer);
 
 ## Change Log
 
-### 3.0.1.1(1.27-2021)
+### 3.0.1.8(1.27-2021)
 
