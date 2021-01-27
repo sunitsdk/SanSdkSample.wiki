@@ -1,6 +1,6 @@
 # Mopub Mediation Custom San SDK
 
-## Step 1.Add the San SDK and Custom SDK
+## Step 1.Add the San Custom SDK
 
 open your project and update the app module’s build.gradle to have the following repositories and dependencies:
 
