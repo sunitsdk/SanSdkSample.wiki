@@ -17,16 +17,16 @@ dependencies {
 }
 ```
 
-
-
 ## Step 2.Manage Custom Native Network
+
+**Note**: **"xxx"** needs to be replaced with the Midas ad placement id of your App
 
 | AD Type      | Custom event class                   | Custom event class data                                      |
 | ------------ | ------------------------------------ | ------------------------------------------------------------ |
-| Native       | com.mopub.nativeads.SanNative        | {"placement_id":"your san placement of native"}              |
-| Banner       | com.mopub.mobileads.SanBanner        | {"placement_id":"your san placement of banner_320x50","banner_size":"banner-320x50"}<br />or<br />{"placement_id":"your san placement of banner_300x250","banner_size":"banner-300x250"} |
-| Interstitial | com.mopub.mobileads.SanInterstitial  | {"placement_id":"your san placement of interstitial”}        |
-| Rewarded     | com.mopub.mobileads.SanRewardedVideo | {"placement_id":"your san placement of rewarded video”}      |
+| Native       | com.mopub.nativeads.SanNative        | {"placement_id":"xxx"}              |
+| Banner       | com.mopub.mobileads.SanBanner        | {"placement_id":"xxx","banner_size":"banner-320x50"}<br />or<br />{"placement_id":"xxx","banner_size":"banner-300x250"} |
+| Interstitial | com.mopub.mobileads.SanInterstitial  | {"placement_id":"xxx”}        |
+| Rewarded     | com.mopub.mobileads.SanRewardedVideo | {"placement_id":"xxx”}      |
 
 
 
