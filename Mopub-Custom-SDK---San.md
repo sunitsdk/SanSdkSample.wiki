@@ -1,20 +1,26 @@
 # Mopub Mediation Custom San SDK
 
 ## Step 1.Add the San Custom SDK
+### 1. Download the [sunit-sdk.zip](https://github.com/sunitsdk/SanSdkSample/files/6456503/sunit-sdk.zip). Create a sunit_sdk folder in your project's top-level directory, and place the entire contents of the zip in that folder. Your directory structure should look like <project_root_dir>/sunit_sdk/com/sunit/...., can refrence [SanSdkSample](https://github.com/sunitsdk/SanSdkSample/tree/master/sunit-sdk)
+### 2. Open your app's project level build.gradle file.
+```
+allprojects {
+    repositories {
+        maven {
+            url "${project.rootDir}/sunit_sdk"
+        }
+        google()
+        jcenter()
 
-open your project and update the app module’s build.gradle to have the following repositories and dependencies:
+    }
+}
+```
+
+### 3. Reference it as a dependency in your app-level build.gradle file: Open the app-level build.gradle file and add the line in bold below to the dependencies section.
 
 ```
-repositories {
-    // ... other project repositories
-    maven {url "https://dl.bintray.com/sunitsdk/SUnit"}
-}
-//...
-
-dependencies {
-    // ... other project dependencies
-    api "com.sunit:mopub-san:3.0.1.8"// San open sdk
-}
+//San open sdk
+implementation "com.sunit:mopub-san:3.1.0.2"
 ```
 
 ## Step 2.Manage Custom Native Network
@@ -41,6 +47,7 @@ MoPubNative.registerAdRenderer(sanAdRenderer);
 
 
 ## Change Log
+### 3.1.0.2(5.11-2021)
 
 ### 3.0.1.8(1.27-2021)
 
