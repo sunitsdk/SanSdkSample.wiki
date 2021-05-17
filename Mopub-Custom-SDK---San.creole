@@ -1,8 +1,8 @@
 # Mopub Mediation Custom San SDK
 
 ## Step 1.Add the San Custom SDK
-### 1. Download the [sunit-sdk.zip](https://github.com/sunitsdk/SanSdkSample/files/6456503/sunit-sdk.zip). Create a sunit_sdk folder in your project's top-level directory, and place the entire contents of the zip in that folder. Your directory structure should look like <project_root_dir>/sunit_sdk/com/sunit/...., can refrence [SanSdkSample](https://github.com/sunitsdk/SanSdkSample/tree/master/sunit-sdk)
-### 2. Open your app's project level build.gradle file.
+### 1. Download the [sunit-sdk.zip](https://github.com/sunitsdk/SanSdkSample/blob/master/sunit-sdk.zip). Create a sunit_sdk folder in your project's top-level directory, and place the entire contents of the zip in that folder. Your directory structure should look like <project_root_dir>/sunit_sdk/com/sunit/...., can refrence [SanSdkSample](https://github.com/sunitsdk/SanSdkSample/tree/master/sunit-sdk)
+### 2. Open your app's project level b``uild.gradle file.
 ```
 allprojects {
     repositories {
