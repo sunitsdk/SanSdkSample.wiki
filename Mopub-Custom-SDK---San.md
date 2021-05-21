@@ -20,7 +20,7 @@ allprojects {
 
 ```
 //San open sdk
-implementation "com.sunit:mopub-san:3.1.0.2"
+implementation "com.sunit:mopub-san:3.1.0.3"
 ```
 
 ## Step 2.Manage Custom Native Network
@@ -47,6 +47,9 @@ MoPubNative.registerAdRenderer(sanAdRenderer);
 
 
 ## Change Log
+### 3.1.0.3(5.21-2021)
+    opt permission checker
+
 ### 3.1.0.2(5.11-2021)
 
 ### 3.0.1.8(1.27-2021)
