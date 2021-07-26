@@ -2,7 +2,7 @@
 
 ## Step 1.Add the San Custom SDK
 ### 1. Download the [sunit-sdk.zip](https://github.com/sunitsdk/SanSdkSample/blob/master/sunit-sdk.zip). Create a sunit_sdk folder in your project's top-level directory, and place the entire contents of the zip in that folder. Your directory structure should look like <project_root_dir>/sunit_sdk/com/sunit/...., can refrence [SanSdkSample](https://github.com/sunitsdk/SanSdkSample/tree/master/sunit-sdk)
-### 2. Open your app's project level b``uild.gradle file.
+### 2. Open your app's project level build.gradle file.
 ```
 allprojects {
     repositories {
@@ -31,8 +31,8 @@ implementation "com.sunit:mopub-san:3.1.0.3"
 | ------------ | ------------------------------------ | ------------------------------------------------------------ |
 | Native       | com.mopub.nativeads.SanNative        | {"placement_id":"xxx"}              |
 | Banner       | com.mopub.mobileads.SanBanner        | {"placement_id":"xxx","banner_size":"banner-320x50"}<br />or<br />{"placement_id":"xxx","banner_size":"banner-300x250"} |
-| Interstitial | com.mopub.mobileads.SanInterstitial  | {"placement_id":"xxx”}        |
-| Rewarded     | com.mopub.mobileads.SanRewardedVideo | {"placement_id":"xxx”}      |
+| Interstitial | com.mopub.mobileads.SanInterstitial  | {"placement_id":"xxx"}        |
+| Rewarded     | com.mopub.mobileads.SanRewardedVideo | {"placement_id":"xxx"}      |
 
 
 
